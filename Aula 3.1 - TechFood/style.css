@@ -1,0 +1,178 @@
+
+ /* Reset geral */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* TOPO DA LOJA */
+
+#topo-loja{
+    background: linear-gradient(90deg,#1f1f1f,#3a3a3a);
+    color: #f5f5f5;
+    padding: 40px;
+    text-align: center;
+}
+
+#topo-loja h1{
+    letter-spacing: 3px;
+    font-size: 2rem;
+}
+
+/* MENU */
+
+#bt_menu, #label-menu{
+    display: none;
+}
+
+#menu ul{
+    list-style: none;
+    margin-top: 15px;
+}
+
+#menu li{
+    display: inline-block;
+    margin: 0 15px;
+}
+
+#menu a{
+    color: #f1c40f;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#menu a:hover{
+    color: #ffffff;
+}
+
+/* TITULOS */
+
+.titulo-secao{
+    text-align: center;
+    margin-top: 40px;
+    color: #8b0000;
+    font-size: 1.8rem;
+}
+
+/* VITRINE */
+
+.vitrine-grid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+    padding: 25px;
+}
+
+/* CARD PRODUTO */
+
+.card{
+    background-color: #f7f2ea;
+    border-radius: 15px;
+    padding: 10px;
+    text-align: center;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+.card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+.card img{
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* PREÇO */
+
+.preco{
+    display: block;
+    color: #e67e22;
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+/* BOTÃO */
+
+.pt_pedido{
+    background: #f1c40f;
+    color: #333;
+    border: none;
+    padding: 8px;
+    width: 70%;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.pt_pedido:hover{
+    background: #e67e22;
+    color: white;
+}
+
+/* RODAPÉ */
+
+#rodape{
+    background-color:#000;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+/* MEDIA QUERIES */
+
+@media only screen and (max-width:1024px){
+
+    .vitrine-grid{
+        grid-template-columns: repeat(2,1fr);
+    }
+
+}
+
+@media only screen and (max-width:600px){
+
+    h1{
+        font-size: 1.4rem;
+    }
+
+    #label-menu{
+        display: block;
+        font-size: 2.5rem;
+        color: #f1c40f;
+        cursor: pointer;
+        margin-top: 10px;
+    }
+
+    #menu ul{
+        display: none;
+    }
+
+    #btn-menu:checked ~ #menu ul{
+        display: block;
+        padding: 10px 0;
+    }
+
+    #menu li{
+        display: block;
+        margin: 15px 0;
+        border-bottom: 1px solid #444;
+        padding-bottom: 10px;
+    }
+
+    .vitrine-grid{
+        grid-template-columns: 1fr;
+    }
+
+    .desc{
+        display: none;
+    }
+
+}

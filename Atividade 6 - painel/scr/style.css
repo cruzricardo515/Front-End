@@ -1,0 +1,46 @@
+body {
+  background: #bfc3c7;
+  color: rgb(12, 10, 10);
+  font-family: sans-serif;
+  display: flex;
+  justify-content: center;
+  padding: 50px;
+}
+.dashboard {
+  background: #799abc;
+  padding: 30px;
+  border-radius: 12px;
+  width: 350px;
+}
+.card-acao {
+  background: rgba(138, 136, 136, 0.1);
+  padding: 15px;
+  border-radius: 8px;
+  margin: 15px 0;
+}
+input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 10px;
+  border-radius: 4px;
+  border: none;
+}
+#btn-curtir {
+  width: 100%;
+  padding: 10px;
+  background: #ca5e5e;
+  border: none;
+  color: rgb(0, 0, 0);
+  cursor: pointer;
+  border-radius: 5px;
+  font-weight: bold;
+}
+#caixa-cor {
+  height: 80px;
+  background: #4ea7ad;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  cursor: crosshair;
+}
